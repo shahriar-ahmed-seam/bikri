@@ -3,9 +3,8 @@
 /**
  * Pitch Mode
  * ----------
- * A 60-second choreographed demo loop intended for live hackathon
- * judging sessions. Triggers from the floating "Launch Pitch Scenario"
- * button and runs through:
+ * A 60-second choreographed walkthrough for product demos. Triggers from
+ * the floating "Launch Pitch Scenario" button and runs through:
  *
  *   1. 0s   – flash-populate the analytics dashboard
  *              (৳84,200 sales, 94% automation rate, +1,420 viewers)

@@ -1,8 +1,7 @@
 /**
  * Domain enums and shared type aliases that mirror the CHECK constraints in
- * `database_schema.sql`. The frontend code never talks to the DB directly —
- * it goes through the repository layer in `src/lib/repositories/*`, which
- * returns these typed objects.
+ * `database_schema.sql`. UI components consume these typed objects through the
+ * mock data and service layers in `src/lib`.
  */
 
 export type Locale = "en" | "bn";

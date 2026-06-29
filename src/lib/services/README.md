@@ -1,4 +1,4 @@
-# DeshiCommerce AI — Service Layer
+# Bikri — Service Layer
 
 This directory implements the **Service Repository Pattern**: each third-party
 integration is exposed as a TypeScript module with a stable interface, a

@@ -2,7 +2,7 @@
  * Transactional infrastructure: Resend (email) + Greenweb/Twilio (SMS).
  *
  * Real flow:
- *   - Resend: POST /emails with from=brand@deshicommerce.ai, html body, react
+ *   - Resend: POST /emails with from=hello@bikri.shop, html body, react
  *     component. Returns id `re_xxx`.
  *   - Greenweb SMS: GET https://api.greenweb.com.bd/api.php?to=...&msg=...
  *     with token in query. Returns balance + status.
